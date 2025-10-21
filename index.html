@@ -1,0 +1,50 @@
+<head>
+    <title>My Website</title>
+</head>
+<body>
+    <h1 class="pidor">Welcome to my website</h1>
+    <link rel="stylesheet" href="index.css">
+    <p>This is a paragraph of text.</p>
+    
+    <!-- Форма для создания новых элементов -->
+    <div class="form-container">
+        <h3>Создать новый элемент</h3>
+        <form id="createForm">
+            <input type="text" id="itemName" placeholder="Название элемента" required>
+            <input type="text" id="itemDescription" placeholder="Описание" required>
+            
+            <!-- Улучшенный выбор цвета -->
+            <div class="color-section">
+                <label for="itemColor">Выберите цвет:</label>
+                <div class="color-picker-container">
+                    <input type="color" id="itemColor" value="#4A90E2" class="color-input">
+                    <div class="color-preview" id="colorPreview"></div>
+                </div>
+                
+                <!-- Предустановленные цвета -->
+                <div class="preset-colors">
+                    <h4>Или выберите из готовых:</h4>
+                    <div class="color-options">
+                        <div class="color-option" data-color="#4A90E2" style="background-color: #4A90E2;" title="Синий"></div>
+                        <div class="color-option" data-color="#E24A4A" style="background-color: #E24A4A;" title="Красный"></div>
+                        <div class="color-option" data-color="#4AE24A" style="background-color: #4AE24A;" title="Зеленый"></div>
+                        <div class="color-option" data-color="#E2E24A" style="background-color: #E2E24A;" title="Желтый"></div>
+                        <div class="color-option" data-color="#E24AE2" style="background-color: #E24AE2;" title="Фиолетовый"></div>
+                        <div class="color-option" data-color="#4AE2E2" style="background-color: #4AE2E2;" title="Голубой"></div>
+                        <div class="color-option" data-color="#E2A04A" style="background-color: #E2A04A;" title="Оранжевый"></div>
+                        <div class="color-option" data-color="#A04AE2" style="background-color: #A04AE2;" title="Пурпурный"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <button type="submit">Создать элемент</button>
+        </form>
+    </div>
+    <!-- Подключение JavaScript -->
+    <script src="app.js"></script>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+</body>
